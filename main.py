@@ -1,7 +1,11 @@
-# Writes the entry text to entry.txt for the grader.
+# Writes the three-word production outage alert to entry.txt.
+# Form: three alert words, then the reason in parentheses.
 import os
 
-ENTRY = 'Database Left Chat (it saw the migration, read the rollback plan, and chose freedom)'
+ENTRY = (
+    "Database Left Chat (it saw the migration, read the rollback plan, "
+    "and chose freedom)"
+)
 
 
 def main():
